@@ -1,0 +1,16 @@
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\Ejemplos\EjemploCadenas\EjemploCadenas_ElenaPJ\EjemploCadenas_ElenaPJ\bin\Debug\net10.0\EjemploCadenas_ElenaPJ.exe
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\Ejemplos\EjemploCadenas\EjemploCadenas_ElenaPJ\EjemploCadenas_ElenaPJ\bin\Debug\net10.0\EjemploCadenas_ElenaPJ.deps.json
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\Ejemplos\EjemploCadenas\EjemploCadenas_ElenaPJ\EjemploCadenas_ElenaPJ\bin\Debug\net10.0\EjemploCadenas_ElenaPJ.runtimeconfig.json
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\Ejemplos\EjemploCadenas\EjemploCadenas_ElenaPJ\EjemploCadenas_ElenaPJ\bin\Debug\net10.0\EjemploCadenas_ElenaPJ.dll
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\Ejemplos\EjemploCadenas\EjemploCadenas_ElenaPJ\EjemploCadenas_ElenaPJ\bin\Debug\net10.0\EjemploCadenas_ElenaPJ.pdb
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\Ejemplos\EjemploCadenas\EjemploCadenas_ElenaPJ\EjemploCadenas_ElenaPJ\obj\Debug\net10.0\EjemploCadenas_ElenaPJ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\Ejemplos\EjemploCadenas\EjemploCadenas_ElenaPJ\EjemploCadenas_ElenaPJ\obj\Debug\net10.0\EjemploCadenas_ElenaPJ.AssemblyInfoInputs.cache
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\Ejemplos\EjemploCadenas\EjemploCadenas_ElenaPJ\EjemploCadenas_ElenaPJ\obj\Debug\net10.0\EjemploCadenas_ElenaPJ.AssemblyInfo.cs
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\Ejemplos\EjemploCadenas\EjemploCadenas_ElenaPJ\EjemploCadenas_ElenaPJ\obj\Debug\net10.0\EjemploCadenas_ElenaPJ.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\Ejemplos\EjemploCadenas\EjemploCadenas_ElenaPJ\EjemploCadenas_ElenaPJ\obj\Debug\net10.0\EjemploCadenas_ElenaPJ.sourcelink.json
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\Ejemplos\EjemploCadenas\EjemploCadenas_ElenaPJ\EjemploCadenas_ElenaPJ\obj\Debug\net10.0\EjemploCadenas_ElenaPJ.dll
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\Ejemplos\EjemploCadenas\EjemploCadenas_ElenaPJ\EjemploCadenas_ElenaPJ\obj\Debug\net10.0\refint\EjemploCadenas_ElenaPJ.dll
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\Ejemplos\EjemploCadenas\EjemploCadenas_ElenaPJ\EjemploCadenas_ElenaPJ\obj\Debug\net10.0\EjemploCadenas_ElenaPJ.pdb
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\Ejemplos\EjemploCadenas\EjemploCadenas_ElenaPJ\EjemploCadenas_ElenaPJ\obj\Debug\net10.0\EjemploCadenas_ElenaPJ.genruntimeconfig.cache
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\Ejemplos\EjemploCadenas\EjemploCadenas_ElenaPJ\EjemploCadenas_ElenaPJ\obj\Debug\net10.0\ref\EjemploCadenas_ElenaPJ.dll
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\Ejemplos\EjemploCadenas\EjemploCadenas_ElenaPJ\EjemploCadenas_ElenaPJ\obj\Debug\net10.0\EjemploC.9CC8491D.Up2Date

@@ -17,9 +17,11 @@
 
             // ENTRADA
             // 1.- Solicitar el nombre del usuario
-
+            usuario = IterfazUsuarioEntrada.SolicitarUsuario();
 
             // 2.- Solicitar la contraseña del usuario
+            contrasena = IterfazUsuarioEntrada.SolicitarContrasena();
+
             // PROCESO
 
             // SALIDA
