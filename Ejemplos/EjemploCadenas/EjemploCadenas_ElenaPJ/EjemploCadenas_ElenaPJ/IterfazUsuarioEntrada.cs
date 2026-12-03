@@ -155,40 +155,35 @@ namespace EjemploCadenas_ElenaPJ
                 {
                     for (int indice = 0; esValida && indice < password.Length; indice++)
                     {
-                        char caracter = password[indice];       // Obtener el caracter de la cadena en la posición indicada por el índice
-
-                        if (Char.IsDigit(caracter))     // Comprobar si el caracter es un dígito
+                        if (!Char.IsDigit(password[indice]))     // Comprobar si el caracter es un dígito
                         {
                             esDigito = true;
                         }
-                        if (Char.IsLower(caracter))     // Comprobar si el caracter es una minúscula
+                        if (!Char.IsLower(password[indice]))     // Comprobar si el caracter es una minúscula
                         {
                             esMinuscula = true;
                         }
-                        if (Char.IsUpper(caracter))     // Comprobar si el caracter es una mayúscula
+                        if (!Char.IsUpper(password[indice]))     // Comprobar si el caracter es una mayúscula
                         {
                             esMayuscula = true;
                         }
-
-                        if (esValida)
-                        {
-                            if (!esDigito)      // Comprobar si la cadena contiene dígitos
-                            {
-                                esMinuscula = false;
-                                idError = 3;
-                            }
-                            if (!esMinuscula)       // Comprobar si la cadena contiene minúsculas
-                            {
-                                esMinuscula = false;
-                                idError = 4;
-                            }
-                            if (!esMayuscula)       // Comprobar si la cadena contiene mayúsculas
-                            {
-                                esMayuscula = false;
-                                idError = 5;
-                            }
-                        }
                        
+                    }
+
+                    if (!esDigito)
+                    {
+                        esValida = false;
+                        idError = 3;
+                    }
+                    else if (!esMinuscula)
+                    {
+                        esValida = false;
+                        idError = 4;
+                    }
+                    else if (!esMayuscula)
+                    {
+                        esValida = false;
+                        idError = 5;
                     }
                 }
                 // 3.- Retroalimentación de Errores
