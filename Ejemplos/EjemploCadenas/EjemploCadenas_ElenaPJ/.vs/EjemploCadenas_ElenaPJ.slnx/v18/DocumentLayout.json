@@ -1,13 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\Ejemplos\\EjemploCadenas\\EjemploCadenas_ElenaPJ\\",
+  "WorkspaceRootPath": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\Ejemplos\\EjemploCadenas\\EjemploCadenas_ElenaPJ\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{094EB216-1FB9-CCEE-763B-F6194CF309C6}|EjemploCadenas_ElenaPJ\\EjemploCadenas_ElenaPJ.csproj|c:\\users\\usuario\\documents\\github\\elenapj03programacion\\ejemplos\\ejemplocadenas\\ejemplocadenas_elenapj\\ejemplocadenas_elenapj\\iterfazusuarioentrada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{094EB216-1FB9-CCEE-763B-F6194CF309C6}|EjemploCadenas_ElenaPJ\\EjemploCadenas_ElenaPJ.csproj|c:\\users\\elepe\\documents\\github\\elenapj03programacion\\ejemplos\\ejemplocadenas\\ejemplocadenas_elenapj\\ejemplocadenas_elenapj\\iterfazusuarioentrada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{094EB216-1FB9-CCEE-763B-F6194CF309C6}|EjemploCadenas_ElenaPJ\\EjemploCadenas_ElenaPJ.csproj|solutionrelative:ejemplocadenas_elenapj\\iterfazusuarioentrada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{094EB216-1FB9-CCEE-763B-F6194CF309C6}|EjemploCadenas_ElenaPJ\\EjemploCadenas_ElenaPJ.csproj|c:\\users\\usuario\\documents\\github\\elenapj03programacion\\ejemplos\\ejemplocadenas\\ejemplocadenas_elenapj\\ejemplocadenas_elenapj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{094EB216-1FB9-CCEE-763B-F6194CF309C6}|EjemploCadenas_ElenaPJ\\EjemploCadenas_ElenaPJ.csproj|c:\\users\\elepe\\documents\\github\\elenapj03programacion\\ejemplos\\ejemplocadenas\\ejemplocadenas_elenapj\\ejemplocadenas_elenapj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{094EB216-1FB9-CCEE-763B-F6194CF309C6}|EjemploCadenas_ElenaPJ\\EjemploCadenas_ElenaPJ.csproj|solutionrelative:ejemplocadenas_elenapj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -24,11 +24,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "IterfazUsuarioEntrada.cs",
-              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\Ejemplos\\EjemploCadenas\\EjemploCadenas_ElenaPJ\\EjemploCadenas_ElenaPJ\\IterfazUsuarioEntrada.cs",
+              "DocumentMoniker": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\Ejemplos\\EjemploCadenas\\EjemploCadenas_ElenaPJ\\EjemploCadenas_ElenaPJ\\IterfazUsuarioEntrada.cs",
               "RelativeDocumentMoniker": "EjemploCadenas_ElenaPJ\\IterfazUsuarioEntrada.cs",
-              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\Ejemplos\\EjemploCadenas\\EjemploCadenas_ElenaPJ\\EjemploCadenas_ElenaPJ\\IterfazUsuarioEntrada.cs",
+              "ToolTip": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\Ejemplos\\EjemploCadenas\\EjemploCadenas_ElenaPJ\\EjemploCadenas_ElenaPJ\\IterfazUsuarioEntrada.cs",
               "RelativeToolTip": "EjemploCadenas_ElenaPJ\\IterfazUsuarioEntrada.cs",
-              "ViewState": "AgIAAJEAAAAAAAAAAAAwwJIAAAA+AAAAAAAAAA==",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAwwJIAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T09:29:50.761Z",
               "EditorCaption": ""
@@ -37,9 +37,9 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\Ejemplos\\EjemploCadenas\\EjemploCadenas_ElenaPJ\\EjemploCadenas_ElenaPJ\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\Ejemplos\\EjemploCadenas\\EjemploCadenas_ElenaPJ\\EjemploCadenas_ElenaPJ\\Program.cs",
               "RelativeDocumentMoniker": "EjemploCadenas_ElenaPJ\\Program.cs",
-              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\Ejemplos\\EjemploCadenas\\EjemploCadenas_ElenaPJ\\EjemploCadenas_ElenaPJ\\Program.cs",
+              "ToolTip": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\Ejemplos\\EjemploCadenas\\EjemploCadenas_ElenaPJ\\EjemploCadenas_ElenaPJ\\Program.cs",
               "RelativeToolTip": "EjemploCadenas_ElenaPJ\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

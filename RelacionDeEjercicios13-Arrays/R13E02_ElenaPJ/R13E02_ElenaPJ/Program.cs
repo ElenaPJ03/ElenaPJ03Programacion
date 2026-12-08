@@ -6,36 +6,52 @@
         static void Main(string[] args)
         {
             // CONSTANTES
-            const int TAMANO_MAX = 10;
+            const int TAMANO_MAX = 10;      // tamaño máximo del array
 
             // VARIABLES
-            int[] numeros;
+            int[] lista;
+            int posicion;       // acumulador
             int suma = 0;
+            int num = 0;
 
             string entrada = "";
-            string lista = "";
+            bool esCorrecto = true;
 
             // INICIALIZACIÓN
-            numeros = new int[TAMANO_MAX];
+            lista = new int[TAMANO_MAX];        // array de tamaño máximo
 
             // ENTRADA
-            for (int i = 0; i < TAMANO_MAX; i++)
+            // Captar los numeros y almacenarlos en el array
+            for (posicion = 0; posicion < TAMANO_MAX; posicion++)
             {
-                Console.WriteLine($"Introduzca el número {i + 1} de {TAMANO_MAX}: ");
-                numeros[i] = int.Parse(Console.ReadLine());
+                do
+                {
+                    Console.WriteLine($"Introduzca el número {posicion + 1} de {TAMANO_MAX}: ");
+                    entrada = Console.ReadLine();
+                    esCorrecto = int.TryParse(entrada, out num);
+
+                    if (!esCorrecto)
+                    {
+                        Console.WriteLine("Error: vuelve a introducir un número");
+                    }
+
+                    lista[posicion] = num;
+
+                } while (!esCorrecto);
+
+                // PROCESO
+                suma = suma + lista[posicion];
+                
             }
 
-            // PROCESO
-            for(int i = 0; i < TAMANO_MAX; i++)
-            {
-                suma += numeros[i];
-                lista += $"{numeros[i]}" + (i < TAMANO_MAX - 1 ? " + " : "");
-            }
+            Console.Clear();
 
             // SALIDA
-            Console.WriteLine("\n--- RESULTADOS ---");
-            Console.WriteLine($"Números almacenados: {lista}");
-            Console.WriteLine($"La suma de los {TAMANO_MAX} elementos es: {suma}");
+            Console.WriteLine($"Suma numeros: {suma}");
+            for (posicion = 0; posicion < TAMANO_MAX; posicion++)
+            {
+                Console.Write($"{lista[posicion]} ");
+            }
         }
     }
 }

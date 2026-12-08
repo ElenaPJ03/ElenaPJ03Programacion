@@ -1,10 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios12-Modulos\\R12E01_ElenaPJ\\",
+  "WorkspaceRootPath": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios12-Modulos\\R12E01_ElenaPJ\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{73336A04-48B0-468D-BDB7-C9EDCEF63CF0}|R12E01_ElenaPJ\\R12E01_ElenaPJ.csproj|c:\\users\\usuario\\documents\\github\\elenapj03programacion\\relaciondeejercicios12-modulos\\r12e01_elenapj\\r12e01_elenapj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{73336A04-48B0-468D-BDB7-C9EDCEF63CF0}|R12E01_ElenaPJ\\R12E01_ElenaPJ.csproj|solutionrelative:r12e01_elenapj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8162B8BD-FD79-B25F-F835-A04916A73994}|R12E01_ElenaPJ\\R12E01_ElenaPJ.csproj|c:\\users\\elepe\\documents\\github\\elenapj03programacion\\relaciondeejercicios12-modulos\\r12e01_elenapj\\r12e01_elenapj\\salidaresultados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8162B8BD-FD79-B25F-F835-A04916A73994}|R12E01_ElenaPJ\\R12E01_ElenaPJ.csproj|solutionrelative:r12e01_elenapj\\salidaresultados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8162B8BD-FD79-B25F-F835-A04916A73994}|R12E01_ElenaPJ\\R12E01_ElenaPJ.csproj|c:\\users\\elepe\\documents\\github\\elenapj03programacion\\relaciondeejercicios12-modulos\\r12e01_elenapj\\r12e01_elenapj\\entradadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8162B8BD-FD79-B25F-F835-A04916A73994}|R12E01_ElenaPJ\\R12E01_ElenaPJ.csproj|solutionrelative:r12e01_elenapj\\entradadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8162B8BD-FD79-B25F-F835-A04916A73994}|R12E01_ElenaPJ\\R12E01_ElenaPJ.csproj|c:\\users\\elepe\\documents\\github\\elenapj03programacion\\relaciondeejercicios12-modulos\\r12e01_elenapj\\r12e01_elenapj\\procesodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8162B8BD-FD79-B25F-F835-A04916A73994}|R12E01_ElenaPJ\\R12E01_ElenaPJ.csproj|solutionrelative:r12e01_elenapj\\procesodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8162B8BD-FD79-B25F-F835-A04916A73994}|R12E01_ElenaPJ\\R12E01_ElenaPJ.csproj|c:\\users\\elepe\\documents\\github\\elenapj03programacion\\relaciondeejercicios12-modulos\\r12e01_elenapj\\r12e01_elenapj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8162B8BD-FD79-B25F-F835-A04916A73994}|R12E01_ElenaPJ\\R12E01_ElenaPJ.csproj|solutionrelative:r12e01_elenapj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,12 +31,51 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "SalidaResultados.cs",
+              "DocumentMoniker": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios12-Modulos\\R12E01_ElenaPJ\\R12E01_ElenaPJ\\SalidaResultados.cs",
+              "RelativeDocumentMoniker": "R12E01_ElenaPJ\\SalidaResultados.cs",
+              "ToolTip": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios12-Modulos\\R12E01_ElenaPJ\\R12E01_ElenaPJ\\SalidaResultados.cs",
+              "RelativeToolTip": "R12E01_ElenaPJ\\SalidaResultados.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:21:42.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProcesoDatos.cs",
+              "DocumentMoniker": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios12-Modulos\\R12E01_ElenaPJ\\R12E01_ElenaPJ\\ProcesoDatos.cs",
+              "RelativeDocumentMoniker": "R12E01_ElenaPJ\\ProcesoDatos.cs",
+              "ToolTip": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios12-Modulos\\R12E01_ElenaPJ\\R12E01_ElenaPJ\\ProcesoDatos.cs",
+              "RelativeToolTip": "R12E01_ElenaPJ\\ProcesoDatos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:19:39.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EntradaDatos.cs",
+              "DocumentMoniker": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios12-Modulos\\R12E01_ElenaPJ\\R12E01_ElenaPJ\\EntradaDatos.cs",
+              "RelativeDocumentMoniker": "R12E01_ElenaPJ\\EntradaDatos.cs",
+              "ToolTip": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios12-Modulos\\R12E01_ElenaPJ\\R12E01_ElenaPJ\\EntradaDatos.cs",
+              "RelativeToolTip": "R12E01_ElenaPJ\\EntradaDatos.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwDAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:08:31.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios12-Modulos\\R12E01_ElenaPJ\\R12E01_ElenaPJ\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios12-Modulos\\R12E01_ElenaPJ\\R12E01_ElenaPJ\\Program.cs",
               "RelativeDocumentMoniker": "R12E01_ElenaPJ\\Program.cs",
-              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios12-Modulos\\R12E01_ElenaPJ\\R12E01_ElenaPJ\\Program.cs",
+              "ToolTip": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios12-Modulos\\R12E01_ElenaPJ\\R12E01_ElenaPJ\\Program.cs",
               "RelativeToolTip": "R12E01_ElenaPJ\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwDEAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-23T07:45:45.772Z",
               "EditorCaption": ""

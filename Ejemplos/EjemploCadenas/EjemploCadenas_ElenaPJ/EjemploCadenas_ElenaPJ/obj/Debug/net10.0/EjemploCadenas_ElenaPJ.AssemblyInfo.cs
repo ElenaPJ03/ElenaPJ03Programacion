@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EjemploCadenas_ElenaPJ")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f252fc70fa72dc180a4e5999554829b36e0171be")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ba845e630ac6cb68ac7c6143e0290359344773e0")]
 [assembly: System.Reflection.AssemblyProductAttribute("EjemploCadenas_ElenaPJ")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EjemploCadenas_ElenaPJ")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("R14E04_ElenaPJ")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+73234e9859390f8e4b5cb3803196c2414f116245")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ba845e630ac6cb68ac7c6143e0290359344773e0")]
 [assembly: System.Reflection.AssemblyProductAttribute("R14E04_ElenaPJ")]
 [assembly: System.Reflection.AssemblyTitleAttribute("R14E04_ElenaPJ")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
