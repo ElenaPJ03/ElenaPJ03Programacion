@@ -40,7 +40,7 @@ namespace R12E01_ElenaPJ
             return cadena;
         }
 
-        public static short LeerNota(string trimestre, short menorNota, short mayorNota)
+        public static float LeerNota(string trimestre, float menorNota, float mayorNota)
         {
             // CONSTANTES
 

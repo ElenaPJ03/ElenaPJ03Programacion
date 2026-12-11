@@ -6,7 +6,7 @@ namespace R12E01_ElenaPJ
 {
     public static class ProcesoDatos
     {
-        public static float CalcularNota(short trimestre1, short trimestre2, short trimestre3)
+        public static float CalcularNota(float trimestre1, float trimestre2, float trimestre3)
         {
             // CONSTANTES
 
@@ -22,7 +22,7 @@ namespace R12E01_ElenaPJ
             return notaFinal;
         }
 
-        public static short RedondearNota(float notaFinal)
+        public static float RedondearNota(float notaFinal)
         {
             // CONSTANTES
 

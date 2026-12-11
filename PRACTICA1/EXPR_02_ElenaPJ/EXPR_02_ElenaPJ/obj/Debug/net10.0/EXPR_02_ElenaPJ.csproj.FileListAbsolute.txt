@@ -1,0 +1,16 @@
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\PRACTICA1\EXPR_02_ElenaPJ\EXPR_02_ElenaPJ\obj\Debug\net10.0\EXPR_02_ElenaPJ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\PRACTICA1\EXPR_02_ElenaPJ\EXPR_02_ElenaPJ\obj\Debug\net10.0\EXPR_02_ElenaPJ.AssemblyInfoInputs.cache
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\PRACTICA1\EXPR_02_ElenaPJ\EXPR_02_ElenaPJ\obj\Debug\net10.0\EXPR_02_ElenaPJ.AssemblyInfo.cs
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\PRACTICA1\EXPR_02_ElenaPJ\EXPR_02_ElenaPJ\obj\Debug\net10.0\EXPR_02_ElenaPJ.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\PRACTICA1\EXPR_02_ElenaPJ\EXPR_02_ElenaPJ\obj\Debug\net10.0\EXPR_02_ElenaPJ.sourcelink.json
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\PRACTICA1\EXPR_02_ElenaPJ\EXPR_02_ElenaPJ\bin\Debug\net10.0\EXPR_02_ElenaPJ.exe
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\PRACTICA1\EXPR_02_ElenaPJ\EXPR_02_ElenaPJ\bin\Debug\net10.0\EXPR_02_ElenaPJ.deps.json
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\PRACTICA1\EXPR_02_ElenaPJ\EXPR_02_ElenaPJ\bin\Debug\net10.0\EXPR_02_ElenaPJ.runtimeconfig.json
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\PRACTICA1\EXPR_02_ElenaPJ\EXPR_02_ElenaPJ\bin\Debug\net10.0\EXPR_02_ElenaPJ.dll
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\PRACTICA1\EXPR_02_ElenaPJ\EXPR_02_ElenaPJ\bin\Debug\net10.0\EXPR_02_ElenaPJ.pdb
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\PRACTICA1\EXPR_02_ElenaPJ\EXPR_02_ElenaPJ\obj\Debug\net10.0\EXPR_02_ElenaPJ.dll
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\PRACTICA1\EXPR_02_ElenaPJ\EXPR_02_ElenaPJ\obj\Debug\net10.0\refint\EXPR_02_ElenaPJ.dll
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\PRACTICA1\EXPR_02_ElenaPJ\EXPR_02_ElenaPJ\obj\Debug\net10.0\EXPR_02_ElenaPJ.pdb
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\PRACTICA1\EXPR_02_ElenaPJ\EXPR_02_ElenaPJ\obj\Debug\net10.0\EXPR_02_ElenaPJ.genruntimeconfig.cache
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\PRACTICA1\EXPR_02_ElenaPJ\EXPR_02_ElenaPJ\obj\Debug\net10.0\ref\EXPR_02_ElenaPJ.dll
+C:\Users\Usuario\Documents\GitHub\ElenaPJ03Programacion\PRACTICA1\EXPR_02_ElenaPJ\EXPR_02_ElenaPJ\obj\Debug\net10.0\EXPR_02_.9273F0D5.Up2Date
