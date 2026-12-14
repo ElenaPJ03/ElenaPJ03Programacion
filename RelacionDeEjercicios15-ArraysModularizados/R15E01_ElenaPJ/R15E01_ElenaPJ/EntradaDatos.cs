@@ -26,6 +26,7 @@ namespace R15E01_ElenaPJ
 
                 // PROCESO
                 //if (cadena == "")
+                //if (string.IsNullOrWhiteSpace(cadena))
                 if (string.IsNullOrEmpty(cadena))
                 {
                     // SALIDA

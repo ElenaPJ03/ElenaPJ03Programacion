@@ -12,18 +12,18 @@
         static void Main(string[] args)
         {
             // CONSTANTES
-            const short NOTA_MIN = 0;
-            const short NOTA_MAX = 10;
+            const float NOTA_MIN = 0;
+            const float NOTA_MAX = 10f;
             // VARIABLES
             string nombre = "";
             string apellidos = "";
             string nombreModulo = "";
 
-            short nota1 = 0;
-            short nota2 = 0;
-            short nota3 = 0;
-            short notaMedia = 0;
-            short notaExpediente = 0;
+            float nota1 = 0;
+            float nota2 = 0;
+            float nota3 = 0;
+            float notaMedia = 0;
+            float notaExpediente = 0;
 
             // ENTRADA
             // Lectura del nombre del alumno/a

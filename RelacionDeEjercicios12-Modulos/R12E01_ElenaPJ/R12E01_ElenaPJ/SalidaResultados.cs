@@ -16,7 +16,7 @@ namespace R12E01_ElenaPJ
             Console.Clear();        // Limpia la pantalla
         }
 
-        public static void MostrarDatosEntrada(string nombre, string apellidos, string modulo, short trimestre1, short trimestre2, short trimestre3)
+        public static void MostrarDatosEntrada(string nombre, string apellidos, string modulo, float trimestre1, float trimestre2, float trimestre3)
         {
             Console.Clear();        // Limpia la pantalla
             Console.WriteLine($"Asignatura:\t{modulo}\n" +
@@ -27,7 +27,7 @@ namespace R12E01_ElenaPJ
                               "*********************************************************************************");
         }
 
-        public static void MostrarResultados(short media, float notaExpediente)
+        public static void MostrarResultados(float media, float notaExpediente)
         {
             Console.WriteLine("Nota Media\n" +
                              $"\t\tBoletín:\t{media}\n" +

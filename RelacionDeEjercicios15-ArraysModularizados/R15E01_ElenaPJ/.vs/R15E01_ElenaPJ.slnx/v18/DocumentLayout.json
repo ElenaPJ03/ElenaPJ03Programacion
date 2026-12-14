@@ -1,14 +1,28 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios15-ArraysModularizados\\R15E01_ElenaPJ\\",
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios15-ArraysModularizados\\R15E01_ElenaPJ\\",
   "Documents": [
     {
+<<<<<<< HEAD
       "AbsoluteMoniker": "D:0:0:{A33A85FA-C0C2-4ABE-043E-72427BDA12A3}|R15E01_ElenaPJ\\R15E01_ElenaPJ.csproj|c:\\users\\elepe\\documents\\github\\elenapj03programacion\\relaciondeejercicios15-arraysmodularizados\\r15e01_elenapj\\r15e01_elenapj\\entradadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A33A85FA-C0C2-4ABE-043E-72427BDA12A3}|R15E01_ElenaPJ\\R15E01_ElenaPJ.csproj|solutionrelative:r15e01_elenapj\\entradadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+=======
+      "AbsoluteMoniker": "D:0:0:{A33A85FA-C0C2-4ABE-043E-72427BDA12A3}|R15E01_ElenaPJ\\R15E01_ElenaPJ.csproj|c:\\users\\usuario\\documents\\github\\elenapj03programacion\\relaciondeejercicios15-arraysmodularizados\\r15e01_elenapj\\r15e01_elenapj\\entradadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A33A85FA-C0C2-4ABE-043E-72427BDA12A3}|R15E01_ElenaPJ\\R15E01_ElenaPJ.csproj|solutionrelative:r15e01_elenapj\\entradadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A33A85FA-C0C2-4ABE-043E-72427BDA12A3}|R15E01_ElenaPJ\\R15E01_ElenaPJ.csproj|c:\\users\\elepe\\documents\\github\\elenapj03programacion\\relaciondeejercicios15-arraysmodularizados\\r15e01_elenapj\\r15e01_elenapj\\procesodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A33A85FA-C0C2-4ABE-043E-72427BDA12A3}|R15E01_ElenaPJ\\R15E01_ElenaPJ.csproj|c:\\users\\usuario\\documents\\github\\elenapj03programacion\\relaciondeejercicios15-arraysmodularizados\\r15e01_elenapj\\r15e01_elenapj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A33A85FA-C0C2-4ABE-043E-72427BDA12A3}|R15E01_ElenaPJ\\R15E01_ElenaPJ.csproj|solutionrelative:r15e01_elenapj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A33A85FA-C0C2-4ABE-043E-72427BDA12A3}|R15E01_ElenaPJ\\R15E01_ElenaPJ.csproj|c:\\users\\usuario\\documents\\github\\elenapj03programacion\\relaciondeejercicios15-arraysmodularizados\\r15e01_elenapj\\r15e01_elenapj\\salidaresultados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A33A85FA-C0C2-4ABE-043E-72427BDA12A3}|R15E01_ElenaPJ\\R15E01_ElenaPJ.csproj|solutionrelative:r15e01_elenapj\\salidaresultados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+>>>>>>> 90f4353f4e5c95e62375e8b992e8887cd130b0d9
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A33A85FA-C0C2-4ABE-043E-72427BDA12A3}|R15E01_ElenaPJ\\R15E01_ElenaPJ.csproj|c:\\users\\usuario\\documents\\github\\elenapj03programacion\\relaciondeejercicios15-arraysmodularizados\\r15e01_elenapj\\r15e01_elenapj\\procesodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A33A85FA-C0C2-4ABE-043E-72427BDA12A3}|R15E01_ElenaPJ\\R15E01_ElenaPJ.csproj|solutionrelative:r15e01_elenapj\\procesodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+<<<<<<< HEAD
     },
     {
       "AbsoluteMoniker": "D:0:0:{A33A85FA-C0C2-4ABE-043E-72427BDA12A3}|R15E01_ElenaPJ\\R15E01_ElenaPJ.csproj|c:\\users\\elepe\\documents\\github\\elenapj03programacion\\relaciondeejercicios15-arraysmodularizados\\r15e01_elenapj\\r15e01_elenapj\\salidaresultados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,6 +31,8 @@
     {
       "AbsoluteMoniker": "D:0:0:{A33A85FA-C0C2-4ABE-043E-72427BDA12A3}|R15E01_ElenaPJ\\R15E01_ElenaPJ.csproj|c:\\users\\elepe\\documents\\github\\elenapj03programacion\\relaciondeejercicios15-arraysmodularizados\\r15e01_elenapj\\r15e01_elenapj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A33A85FA-C0C2-4ABE-043E-72427BDA12A3}|R15E01_ElenaPJ\\R15E01_ElenaPJ.csproj|solutionrelative:r15e01_elenapj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+=======
+>>>>>>> 90f4353f4e5c95e62375e8b992e8887cd130b0d9
     }
   ],
   "DocumentGroupContainers": [
@@ -32,12 +48,13 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "SalidaResultados.cs",
-              "DocumentMoniker": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios15-ArraysModularizados\\R15E01_ElenaPJ\\R15E01_ElenaPJ\\SalidaResultados.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios15-ArraysModularizados\\R15E01_ElenaPJ\\R15E01_ElenaPJ\\SalidaResultados.cs",
               "RelativeDocumentMoniker": "R15E01_ElenaPJ\\SalidaResultados.cs",
-              "ToolTip": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios15-ArraysModularizados\\R15E01_ElenaPJ\\R15E01_ElenaPJ\\SalidaResultados.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios15-ArraysModularizados\\R15E01_ElenaPJ\\R15E01_ElenaPJ\\SalidaResultados.cs",
               "RelativeToolTip": "R15E01_ElenaPJ\\SalidaResultados.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+<<<<<<< HEAD
               "WhenOpened": "2026-12-07T13:06:09.835Z",
               "EditorCaption": ""
             },
@@ -63,22 +80,49 @@
               "ToolTip": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios15-ArraysModularizados\\R15E01_ElenaPJ\\R15E01_ElenaPJ\\EntradaDatos.cs",
               "RelativeToolTip": "R15E01_ElenaPJ\\EntradaDatos.cs",
               "ViewState": "AgIAABwAAAAAAAAAAAAgwDEAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T12:03:26.682Z",
-              "EditorCaption": ""
+=======
+              "WhenOpened": "2026-12-07T13:06:09.835Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "ProcesoDatos.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios15-ArraysModularizados\\R15E01_ElenaPJ\\R15E01_ElenaPJ\\ProcesoDatos.cs",
+              "RelativeDocumentMoniker": "R15E01_ElenaPJ\\ProcesoDatos.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios15-ArraysModularizados\\R15E01_ElenaPJ\\R15E01_ElenaPJ\\ProcesoDatos.cs",
+              "RelativeToolTip": "R15E01_ElenaPJ\\ProcesoDatos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAuAAAAAAAAAA==",
+>>>>>>> 90f4353f4e5c95e62375e8b992e8887cd130b0d9
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:30:51Z"
+            },
+            {
+              "$type": "Document",
+<<<<<<< HEAD
+              "DocumentIndex": 3,
+=======
+              "DocumentIndex": 0,
+              "Title": "EntradaDatos.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios15-ArraysModularizados\\R15E01_ElenaPJ\\R15E01_ElenaPJ\\EntradaDatos.cs",
+              "RelativeDocumentMoniker": "R15E01_ElenaPJ\\EntradaDatos.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios15-ArraysModularizados\\R15E01_ElenaPJ\\R15E01_ElenaPJ\\EntradaDatos.cs",
+              "RelativeToolTip": "R15E01_ElenaPJ\\EntradaDatos.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwD0AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:03:26.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+>>>>>>> 90f4353f4e5c95e62375e8b992e8887cd130b0d9
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios15-ArraysModularizados\\R15E01_ElenaPJ\\R15E01_ElenaPJ\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios15-ArraysModularizados\\R15E01_ElenaPJ\\R15E01_ElenaPJ\\Program.cs",
               "RelativeDocumentMoniker": "R15E01_ElenaPJ\\Program.cs",
-              "ToolTip": "C:\\Users\\elepe\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios15-ArraysModularizados\\R15E01_ElenaPJ\\R15E01_ElenaPJ\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\ElenaPJ03Programacion\\RelacionDeEjercicios15-ArraysModularizados\\R15E01_ElenaPJ\\R15E01_ElenaPJ\\Program.cs",
               "RelativeToolTip": "R15E01_ElenaPJ\\Program.cs",
               "ViewState": "AgIAABkAAAAAAAAAAAAgwDwAAABTAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T11:57:35.31Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-07T11:57:35.31Z"
             }
           ]
         }
